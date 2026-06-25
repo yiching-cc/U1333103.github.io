@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>文章 | 藍以晴</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;700;900&family=Noto+Sans+TC:wght@300;400;500&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .article-full-body {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+    .article-section {
+      margin-bottom: 3rem;
+    }
+    .article-section-title {
+      font-family: var(--serif);
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--gold);
+      margin-bottom: 1rem;
+      padding-bottom: .5rem;
+      border-bottom: 1px solid var(--border);
+    }
+    .article-section p {
+      color: #bbb;
+      font-size: .975rem;
+      line-height: 2;
+      margin-bottom: 1rem;
+    }
+    .article-inline-img {
+      width: 100%;
+      border-radius: 4px;
+      margin: 1.5rem 0 .5rem;
+      border: 1px solid var(--border);
+    }
+    .article-img-caption {
+      text-align: center;
+      font-size: .8rem;
+      color: var(--text-muted);
+      margin-bottom: 1.5rem;
+    }
+  </style>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
+  <div class="container">
+    <a class="navbar-brand brand-logo" href="index.html">藍以晴</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">首頁</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">關於我</a></li>
+        <li class="nav-item"><a class="nav-link" href="skills.html">技能經驗</a></li>
+        <li class="nav-item"><a class="nav-link" href="projects.html">專案作品</a></li>
+        <li class="nav-item"><a class="nav-link active" href="articles.html">文章</a></li>
+        <li class="nav-item"><a class="nav-link" href="awards.html">獲獎榮譽</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<div class="page-header">
+  <div class="container">
+    <p class="section-eyebrow">Articles</p>
+    <h1 class="page-title">我的<span class="gold">文章</span></h1>
+  </div>
+</div>
+
+<section class="section-dark py-5">
+  <div class="container">
+
+    <!-- 文章封面 -->
+    <div class="article-featured mb-5">
+      <div class="row g-0 justify-content-center">
+        <div class="col-lg-8">
+          <div class="article-featured-body">
+            <span class="article-cat">資管觀點</span>
+            <h2 class="article-featured-title">對資管與科技領域的觀點</h2>
+            <div class="article-meta mb-3">
+              <span><i class="fas fa-calendar gold me-1"></i>2025.05.20</span>
+              <span class="ms-3"><i class="fas fa-clock gold me-1"></i>閱讀約 5 分鐘</span>
+            </div>
+            <p class="article-featured-excerpt">身為國立聯合大學資訊管理學系的大二學生，經過這兩年的學習，我對資訊管理這個領域有了更深入的了解。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 文章本文 -->
+    <div class="article-full-body">
+
+      <div class="article-section">
+        <h3 class="article-section-title"> 資管不只是寫程式</h3>
+        <p>剛開始接觸資管時，我認為資管主要就是學習寫程式、建立系統，但隨著接觸更多課程與專題後，我發現資管其實不只是技術，而是結合資訊科技與管理思維，利用科技去解決生活或企業中遇到的問題。</p>
+        <img src="images/article2.jpg" alt="資管學習" class="article-inline-img"
+             onerror="this.src='https://picsum.photos/seed/cls1/900/400'" />
+        <p class="article-img-caption">課程中接觸程式設計、資料庫、網頁開發、API 等多元領域。</p>
+      </div>
+
+      <div class="article-section">
+        <h3 class="article-section-title">透過實作學習，才知道系統開發的複雜</h3>
+        <p>在學習過程中，我接觸了程式設計、資料庫、網頁開發等課程，也透過實際製作專題了解一個系統從規劃、設計到完成的過程，過去可能只覺得寫出程式讓功能運作就好，但實際開發後才發現，使用者需求、操作流程以及系統架構都是需要考量的部分。</p>
+        <p>科技的目的並不是單純追求複雜，而是讓事情變得更有效率、更方便。</p>
+        <img src="images/article3.jpg" alt="專題開發" class="article-inline-img"
+             onerror="this.src='https://picsum.photos/seed/sys1/900/400'" />
+        <p class="article-img-caption">實際動手開發才會發現，系統規劃比想像中重要得多。</p>
+      </div>
+
+      <div class="article-section">
+        <h3 class="article-section-title">AI 與大數據改變了資管人才的需求</h3>
+        <p>近年來人工智慧、大數據與各種新興科技快速發展，也讓我感受到資訊領域一直在改變，現在許多企業開始利用資料分析了解市場需求，透過人工智慧改善工作流程，這也讓資管人才需要具備更多元的能力。</p>
+        <p>除了學習技術之外，也需要培養分析問題、溝通協調以及將技術應用在實際情境中的能力。</p>
+      </div>
+
+      <div class="article-section">
+        <h3 class="article-section-title">資管的優勢與未來方向</h3>
+        <p>我認為資管系學生的優勢在於能夠同時接觸技術與管理兩個面向，未來不一定每個人都會成為專業工程師，但可以成為懂技術、也懂需求的人，協助企業或團隊找到適合的資訊解決方案，這也是我認為資管領域的重要價值。</p>
+        <p>目前身為大二學生，我還在持續累積自己的能力，希望透過課程學習與專案實作，慢慢提升自己在系統開發、資料分析與問題解決方面的能力，科技發展速度很快，只有不斷學習與嘗試，才能跟上未來資訊產業的走向。</p>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container text-center">
+    <p class="footer-name">藍以晴</p>
+    <p class="footer-dept">國立聯合大學 · 資訊管理學系</p>
+    <div class="footer-links">
+      <a href="mailto:U1333103@o365.nuu.edu.tw"><i class="fas fa-envelope"></i></a>
+      <a href="https://github.com/yiching-cc" target="_blank"><i class="fab fa-github"></i></a>
+    </div>
+    <p class="footer-copy">© 2026 藍以晴 · 個人作品集</p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
